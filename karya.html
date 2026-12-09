@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lavos Art & Portfolio - Karya</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lavos Art &amp; Portfolio">
+  <meta property="og:description" content="Setiap ide dimulai dari satu goresan. Jelajahi dunia visual dan karya Lavos.">
+  <meta property="og:image" content="lavos-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lavos — Building a World of Visual Stories">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lavos Art &amp; Portfolio">
+  <meta name="twitter:description" content="Setiap ide dimulai dari satu goresan. Jelajahi dunia visual dan karya Lavos.">
+  <meta name="twitter:image" content="lavos-og.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+
+
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-noise"></div><div class="loader-sweep"></div><div class="loader-flare"></div>
+    <div class="loader-orbit orbit-a"></div><div class="loader-orbit orbit-b"></div>
+    <div class="loader-content">
+      <div class="loader-topline"><span>LAVOS / VISUAL JOURNAL</span><span>EST. CREATIVITY</span></div>
+      <div class="loader-3d-wrap" aria-hidden="true"><div class="loader-3d-orb"><span></span></div><i class="loader-3d-ring ring-one"></i><i class="loader-3d-ring ring-two"></i></div>
+      <div class="loader-artboard"><canvas class="loader-canvas" width="240" height="180" aria-label="Animasi pixel art sedang menggambar"></canvas><span class="artboard-corner corner-one"></span><span class="artboard-corner corner-two"></span><span class="artboard-corner corner-three"></span><span class="artboard-corner corner-four"></span></div>
+      <div class="loader-wordmark"><span>LAVOS</span><i>®</i></div>
+      <p class="loader-caption">Setiap ide dimulai dari satu goresan.</p><p class="loader-subcaption">BUILDING A WORLD OF VISUAL STORIES</p>
+      <div class="loader-progress"><span class="loader-progress-fill"></span></div>
+      <div class="loader-bottomline"><span>DRAWING THE NEXT CHAPTER</span><span class="loader-status">PREPARING EXPERIENCE</span></div>
+    </div>
+  </div>
+
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <div class="container">
+    <div class="lavos-3d-scene" aria-hidden="true"><div class="lavos-3d-orb"><span></span></div><i class="scene-ring scene-ring-a"></i><i class="scene-ring scene-ring-b"></i><span class="scene-spark spark-a"></span><span class="scene-spark spark-b"></span></div>
+    <header class="site-header">
+      <h1 class="logo-title">Portofolio Lavos.</h1>
+      <nav class="main-nav">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="karya.html" class="active">Karya</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="disclaimer-banner gsap-fade">
+        <p class="disclaimer-text">
+          <strong>Catatan! :</strong> Galeri ini berisi beberapa eksperimen visual yang pernah saya kerjakan. Sebagian besar berupa fotografi, disertai gambar dan desain. Setiap karya menyimpan proses belajar yang berbeda.
+        </p>
+      </section>
+
+      <section class="gallery-section">
+        <span class="eyebrow">SELECTED EXPERIMENTS</span>
+        <h2 class="section-title gsap-fade">Galeri Karya<span class="accent-dot">.</span></h2>
+        <p class="section-intro">Tidak semua karya harus sempurna untuk layak ditampilkan. Di sini saya mengumpulkan proses eksplorasi, latihan, dan hasil yang ingin saya ingat sebagai bagian dari perkembangan.</p>
+        
+        <div class="gallery-filters" role="group" aria-label="Filter kategori karya"><button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Semua</button><button type="button" class="filter-btn" data-filter="fotografi" aria-pressed="false">Fotografi</button><button type="button" class="filter-btn" data-filter="desain" aria-pressed="false">Desain</button><button type="button" class="filter-btn" data-filter="menggambar" aria-pressed="false">Menggambar</button></div><div class="gallery-grid">
+          <div class="gallery-card gsap-card" data-category="fotografi">
+            <div class="img-placeholder" role="button" tabindex="0" aria-label="Buka pratinjau karya" onclick="openLightbox(this)">
+              <img src="SaveVid.Net_700800169_17868841569674867_2697788972897537472_n (1).jpg" alt="Foto 1">
+            </div>
+            <div class="card-info">
+              <span class="category-tag">Fotografi</span>
+              <h3>Foto Menara</h3>
+            </div>
+          </div>
+
+          <div class="gallery-card gsap-card" data-category="fotografi">
+            <div class="img-placeholder" role="button" tabindex="0" aria-label="Buka pratinjau karya" onclick="openLightbox(this)">
+              <img src="SaveVid.Net_702163530_17869077072674867_4956225728543002226_n.jpg" alt="Foto 2">
+            </div>
+            <div class="card-info">
+              <span class="category-tag">Fotografi</span>
+              <h3>Foto Freeze</h3>
+            </div>
+          </div>
+
+          <div class="gallery-card gsap-card" data-category="desain">
+            <div class="img-placeholder" role="button" tabindex="0" aria-label="Buka pratinjau karya" onclick="openLightbox(this)">
+              <img src="2. UJian PTS IKBAR.png" alt="Lavos Art Commission Poster">
+            </div>
+            <div class="card-info">
+              <span class="category-tag">Desain</span>
+              <h3>Lavos Art Commission Poster</h3>
+            </div>
+          </div>
+
+          <div class="gallery-card gsap-card" data-category="menggambar">
+            <div class="img-placeholder" role="button" tabindex="0" aria-label="Buka pratinjau karya" onclick="openLightbox(this)">
+              <img src="SaveVid.Net_619238518_17844052467674867_9151331548353424636_n.jpg" alt="Hand Drawn - Semi Realism">
+            </div>
+            <div class="card-info">
+              <span class="category-tag">Menggambar</span>
+              <h3>Hand Drawn - Semi Realism</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+  <div id="lightbox" class="lightbox-modal" aria-hidden="true" onclick="if(event.target===this) closeLightbox()">
+    <button class="lightbox-close" type="button" aria-label="Tutup" onclick="closeLightbox()">&times;</button>
+    <img id="lightbox-img" src="" alt="Pratinjau Karya">
+  </div>
+
+  <footer class="site-footer">
+    <div><span class="footer-mark">L.</span><p><strong>Lavos Art &amp; Portfolio</strong><br>Ruang kecil untuk menyimpan proses, ide, dan karya visual.</p></div>
+    <span class="footer-note">Dibuat dengan rasa ingin tahu &amp; kemauan untuk terus berkembang.</span>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
+
+  <button class="sound-toggle" type="button" aria-pressed="false" aria-label="Aktifkan backsound"><span class="sound-icon">♫</span><span class="sound-label">SOUND OFF</span><span class="sound-bars"><i></i><i></i><i></i><i></i></span></button>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
